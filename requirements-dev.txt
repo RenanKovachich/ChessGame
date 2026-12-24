@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional test oracle, never imported by the game itself.
+chess==2.0.0

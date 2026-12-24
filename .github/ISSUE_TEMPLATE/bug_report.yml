@@ -1,0 +1,31 @@
+name: Bug report / Relato de erro
+description: Report a reproducible problem
+title: "[Bug]: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: ChessGame version
+      placeholder: "6.0.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS and how you launched the game
+      placeholder: "Windows 11 x64, portable executable"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Share a minimal, non-sensitive PGN if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual behavior
+    validations:
+      required: true

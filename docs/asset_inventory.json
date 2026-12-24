@@ -1,0 +1,14 @@
+{
+  "data/imgs/b_bishop.png": "4549a4c04eda8de66e848ea33e539b642d9b8088e1eb35fd6a1266efda75b3d7",
+  "data/imgs/b_king.png": "1473eaa99650a0920b04e389b9fdc47f5ce75189ebacecc354d4ffba30922b97",
+  "data/imgs/b_knight.png": "0499055203186f5afc5f4e6bcc3f00bb79910e00cf25fea94c3cf0bb5da62d47",
+  "data/imgs/b_pawn.png": "aaecb3847891fe14b3fa7486ad5d93c36e0ec860a08de1906f10bc0622597048",
+  "data/imgs/b_queen.png": "10006a43feed3163b931ec23d3128ac642aad517ff9b43a3b2c1f94e6f8ce5bb",
+  "data/imgs/b_rook.png": "9bb27d927f1f89c7be9d31c623f34d4d9aa55762227db2f0b984d184cc8bff67",
+  "data/imgs/w_bishop.png": "9c8a7cd41e74b85f39f3a680a02b5a779c46206414593a2620fa9ab7ba124b53",
+  "data/imgs/w_king.png": "1a8590b57440c17392d9bc90f02d5a77e00dfebd2fc4c0e9a637a6edf2703def",
+  "data/imgs/w_knight.png": "3db5cd05470c08c6c72e8e6960b6c6cb61808de0ccd0b67592cf7381b37b4382",
+  "data/imgs/w_pawn.png": "9a0b001b39453e73e0bfd41d109646e5e3374b35e92861f25a725b7e107db801",
+  "data/imgs/w_queen.png": "99b1060985b49053dfa803a583afc809baf906647f3c56b7bb02e5623f8b10f6",
+  "data/imgs/w_rook.png": "38e9b05f10a7293db69bc268478a5a61cf3d4a2afe2db3bf7e97a9d1d3243905"
+}

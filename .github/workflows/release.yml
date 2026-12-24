@@ -1,0 +1,101 @@
+name: Build and prepare Windows release
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  quality:
+    uses: ./.github/workflows/tests.yml
+    permissions:
+      contents: read
+
+  windows-build:
+    needs: quality
+    runs-on: windows-latest
+    timeout-minutes: 25
+    env:
+      SDL_VIDEODRIVER: dummy
+      SDL_AUDIODRIVER: dummy
+      PYGAME_HIDE_SUPPORT_PROMPT: '1'
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12'
+          architecture: x64
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-build.txt
+      - name: Verify release tag
+        shell: pwsh
+        run: |
+          if ($env:GITHUB_REF_TYPE -eq 'tag') {
+            python scripts/release_tools.py check --tag $env:GITHUB_REF_NAME
+          } else {
+            python scripts/release_tools.py check
+          }
+          if ($LASTEXITCODE -ne 0) { throw 'Version check failed.' }
+      - name: Build, smoke-test and verify Windows package
+        shell: pwsh
+        run: ./scripts/build_windows.ps1 -UseCurrentPython
+      - name: Preserve frozen smoke report
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: windows-frozen-smoke
+          path: dist/smoke-report.json
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Upload Windows distributable
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: ChessGame-Windows-x64
+          path: |
+            release/ChessGame-v*-Windows-x64.zip
+            release/ChessGame-v*-Windows-x64.zip.sha256
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
+
+  prepare-release:
+    needs: windows-build
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with:
+          name: ChessGame-Windows-x64
+          path: release
+      - name: Verify checksum, contents and commit, then prepare draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          python scripts/release_tools.py check --tag "$TAG"
+          archive="release/ChessGame-${TAG}-Windows-x64.zip"
+          python scripts/release_tools.py verify "$archive" --target windows-x64 --commit "$(git rev-parse HEAD)"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "A release for $TAG already exists. Review it without overwriting assets."
+            exit 1
+          fi
+          gh release create "$TAG" "$archive" "$archive.sha256" --verify-tag --draft --title "ChessGame $TAG" --notes-file docs/RELEASE_NOTES.md

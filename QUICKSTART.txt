@@ -1,0 +1,31 @@
+ChessGame 6.0.0 — Renan Kovachich
+
+PT-BR
+1. Extraia o ZIP inteiro em uma pasta de sua preferência.
+2. Abra ChessGame.exe. Não é necessário instalar Python.
+3. Em Configurações, escolha o idioma, tema e salvamento automático.
+4. Partidas salvas, preferências e estatísticas ficam em:
+   %LOCALAPPDATA%\ChessGame\profile.json
+5. Use o menu "Continuar partida" para recuperar uma partida em andamento.
+6. O aplicativo é portátil e não assinado digitalmente. O Windows pode mostrar
+   um aviso de reputação. Verifique a origem do arquivo e o SHA-256 publicado
+   antes de executá-lo. Não desative as proteções do sistema.
+
+EN
+1. Extract the entire ZIP to a directory of your choice.
+2. Open ChessGame.exe. No Python installation is needed.
+3. Choose language, board theme and autosave in Settings.
+4. Preferences, saved game and statistics live at:
+   %LOCALAPPDATA%\ChessGame\profile.json
+5. Continue an unfinished game with "Resume game".
+6. This portable executable is unsigned. Windows may show a reputation warning.
+   Check the source and published SHA-256. Do not disable system protections.
+
+IA / AI: Fácil/Easy = random; Médio/Medium = tactical depth up to 3;
+Difícil/Hard = advanced search up to depth 6. The search budget is adaptive.
+Stockfish optional (experimental), only if installed separately:
+   ChessGame.exe --stockfish "C:\path\to\stockfish.exe"
+Select Hard; falls back to the local AI if the UCI engine fails.
+
+Keyboard / Teclado: U undo/desfazer, R restart/reiniciar, D draw/empate,
+S save PGN/salvar PGN, Esc cancel/cancelar.

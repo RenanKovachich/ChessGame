@@ -1,0 +1,112 @@
+{
+  "version": "6.0.0",
+  "quality": {
+    "status": "passed",
+    "version": "6.0.0",
+    "platform": "Linux",
+    "python": "3.12.16",
+    "tests": 118,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 13.482
+  },
+  "source_smoke": {
+    "status": "passed",
+    "version": "6.0.0",
+    "pygame": "2.6.1",
+    "tk": "9.0",
+    "checks": [
+      "sprites",
+      "render",
+      "move",
+      "preferences",
+      "recovery",
+      "PGN",
+      "statistics",
+      "background AI"
+    ]
+  },
+  "frozen_linux_smoke": {
+    "status": "passed",
+    "version": "6.0.0",
+    "pygame": "2.6.1",
+    "tk": "9.0",
+    "checks": [
+      "sprites",
+      "render",
+      "move",
+      "preferences",
+      "recovery",
+      "PGN",
+      "statistics",
+      "background AI"
+    ]
+  },
+  "linux_package_verification": {
+    "status": "passed",
+    "name": "ChessGame-v6.0.0-Linux-x64.zip",
+    "sha256": "791f48589572f66122ef360c596b194d500fb191a6fd98a8ba85309dd8406263",
+    "size_bytes": 43873971,
+    "manifest": {
+      "build_dependencies": {
+        "altgraph": "0.17.5",
+        "packaging": "26.4",
+        "pygame": "2.6.1",
+        "pyinstaller": "6.20.0",
+        "pyinstaller-hooks-contrib": "2026.11",
+        "setuptools": "84.2.1"
+      },
+      "files": {
+        "ChessGame": {
+          "bytes": 44288768,
+          "sha256": "9bc8dc46915e0456787022edf8ab646c7f95e6781b87e2806446124ca4ef884b"
+        },
+        "NOTICE.md": {
+          "bytes": 2101,
+          "sha256": "0ef594460c891d35d363d8c3ed6826ec219138ee911f63be63a5cadc59490b61"
+        },
+        "QUICKSTART.txt": {
+          "bytes": 1569,
+          "sha256": "af033e0648b806a10151e3443b447ace063e98887076f6ef057802d9b260cdec"
+        },
+        "RELEASE_NOTES.md": {
+          "bytes": 1506,
+          "sha256": "9e53c56f24f4e6c0fbe824bdb5b8c46e595d91918fde3dabd3d1183750d63032"
+        },
+        "licenses/pygame/pygame/docs/generated/LGPL.txt": {
+          "bytes": 26430,
+          "sha256": "a190dc9c8043755d90f8b0a75fa66b9e42d4af4c980bf5ddc633f0124db3cee7"
+        },
+        "licenses/pyinstaller/pyinstaller-6.20.0.dist-info/licenses/COPYING.txt": {
+          "bytes": 32138,
+          "sha256": "dcf75fdb959db1e3b41c0f8505069d2ece781b5ec6b3d0a4d30975cfc6580245"
+        },
+        "licenses/python/LICENSE.txt": {
+          "bytes": 13936,
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        },
+        "smoke-report.json": {
+          "bytes": 226,
+          "sha256": "d6a2ee32292e4998d8a5fcec572738720223aa157afcd605649ddc9a87a67038"
+        }
+      },
+      "generated_at_utc": "2026-12-24T19:55:11+00:00",
+      "python": "3.12.16",
+      "schema_version": 1,
+      "source_commit": null,
+      "source_dirty": null,
+      "target": "linux-x64",
+      "version": "6.0.0"
+    }
+  },
+  "workflow_yaml_parse": "passed",
+  "native_windows": "not executed",
+  "github_actions": "not executed",
+  "portfolio": {
+    "static_checks": "passed",
+    "javascript_simulated_dom": "passed",
+    "visual_browser": "not executed (browser executable unavailable)"
+  },
+  "note": "Linux package is local validation evidence, not a distributed Windows build."
+}

@@ -1,0 +1,654 @@
+[
+  {
+    "version": "4.0.0",
+    "budget_seconds": 0.15,
+    "difficulty": "hard",
+    "trials": 30,
+    "passed": 30,
+    "legal": 30,
+    "median_ms": 37.98,
+    "results": [
+      {
+        "case": "queen mate in one",
+        "repeat": 1,
+        "move": "f7f8",
+        "passed": true,
+        "elapsed_ms": 0.71,
+        "legal": true
+      },
+      {
+        "case": "queen mate in one",
+        "repeat": 2,
+        "move": "f7f8",
+        "passed": true,
+        "elapsed_ms": 0.59,
+        "legal": true
+      },
+      {
+        "case": "queen mate in one",
+        "repeat": 3,
+        "move": "f7f8",
+        "passed": true,
+        "elapsed_ms": 0.59,
+        "legal": true
+      },
+      {
+        "case": "back rank mate",
+        "repeat": 1,
+        "move": "a1a8",
+        "passed": true,
+        "elapsed_ms": 0.97,
+        "legal": true
+      },
+      {
+        "case": "back rank mate",
+        "repeat": 2,
+        "move": "a1a8",
+        "passed": true,
+        "elapsed_ms": 0.96,
+        "legal": true
+      },
+      {
+        "case": "back rank mate",
+        "repeat": 3,
+        "move": "a1a8",
+        "passed": true,
+        "elapsed_ms": 0.97,
+        "legal": true
+      },
+      {
+        "case": "win hanging queen",
+        "repeat": 1,
+        "move": "e4d5",
+        "passed": true,
+        "elapsed_ms": 150.04,
+        "legal": true
+      },
+      {
+        "case": "win hanging queen",
+        "repeat": 2,
+        "move": "e4d5",
+        "passed": true,
+        "elapsed_ms": 150.19,
+        "legal": true
+      },
+      {
+        "case": "win hanging queen",
+        "repeat": 3,
+        "move": "e4d5",
+        "passed": true,
+        "elapsed_ms": 150.15,
+        "legal": true
+      },
+      {
+        "case": "black wins hanging queen",
+        "repeat": 1,
+        "move": "e5d4",
+        "passed": true,
+        "elapsed_ms": 120.58,
+        "legal": true
+      },
+      {
+        "case": "black wins hanging queen",
+        "repeat": 2,
+        "move": "e5d4",
+        "passed": true,
+        "elapsed_ms": 118.84,
+        "legal": true
+      },
+      {
+        "case": "black wins hanging queen",
+        "repeat": 3,
+        "move": "e5d4",
+        "passed": true,
+        "elapsed_ms": 120.29,
+        "legal": true
+      },
+      {
+        "case": "avoid poisoned rook",
+        "repeat": 1,
+        "move": "e4d4",
+        "passed": true,
+        "elapsed_ms": 150.11,
+        "legal": true
+      },
+      {
+        "case": "avoid poisoned rook",
+        "repeat": 2,
+        "move": "e4d4",
+        "passed": true,
+        "elapsed_ms": 150.08,
+        "legal": true
+      },
+      {
+        "case": "avoid poisoned rook",
+        "repeat": 3,
+        "move": "e4d4",
+        "passed": true,
+        "elapsed_ms": 150.12,
+        "legal": true
+      },
+      {
+        "case": "queen promotion",
+        "repeat": 1,
+        "move": "a7a8q",
+        "passed": true,
+        "elapsed_ms": 25.85,
+        "legal": true
+      },
+      {
+        "case": "queen promotion",
+        "repeat": 2,
+        "move": "a7a8q",
+        "passed": true,
+        "elapsed_ms": 33.37,
+        "legal": true
+      },
+      {
+        "case": "queen promotion",
+        "repeat": 3,
+        "move": "a7a8q",
+        "passed": true,
+        "elapsed_ms": 23.37,
+        "legal": true
+      },
+      {
+        "case": "mate in two A",
+        "repeat": 1,
+        "move": "c7g7",
+        "passed": true,
+        "elapsed_ms": 44.68,
+        "legal": true
+      },
+      {
+        "case": "mate in two A",
+        "repeat": 2,
+        "move": "c7g7",
+        "passed": true,
+        "elapsed_ms": 42.59,
+        "legal": true
+      },
+      {
+        "case": "mate in two A",
+        "repeat": 3,
+        "move": "c7g7",
+        "passed": true,
+        "elapsed_ms": 44.07,
+        "legal": true
+      },
+      {
+        "case": "mate in two B",
+        "repeat": 1,
+        "move": "a5b6",
+        "passed": true,
+        "elapsed_ms": 24.8,
+        "legal": true
+      },
+      {
+        "case": "mate in two B",
+        "repeat": 2,
+        "move": "a5b6",
+        "passed": true,
+        "elapsed_ms": 24.49,
+        "legal": true
+      },
+      {
+        "case": "mate in two B",
+        "repeat": 3,
+        "move": "a5b6",
+        "passed": true,
+        "elapsed_ms": 27.24,
+        "legal": true
+      },
+      {
+        "case": "mate in two C",
+        "repeat": 1,
+        "move": "e3f2",
+        "passed": true,
+        "elapsed_ms": 44.03,
+        "legal": true
+      },
+      {
+        "case": "mate in two C",
+        "repeat": 2,
+        "move": "e3f2",
+        "passed": true,
+        "elapsed_ms": 46.92,
+        "legal": true
+      },
+      {
+        "case": "mate in two C",
+        "repeat": 3,
+        "move": "e3f2",
+        "passed": true,
+        "elapsed_ms": 43.51,
+        "legal": true
+      },
+      {
+        "case": "mate in two D",
+        "repeat": 1,
+        "move": "a5g5",
+        "passed": true,
+        "elapsed_ms": 29.81,
+        "legal": true
+      },
+      {
+        "case": "mate in two D",
+        "repeat": 2,
+        "move": "a5g5",
+        "passed": true,
+        "elapsed_ms": 29.85,
+        "legal": true
+      },
+      {
+        "case": "mate in two D",
+        "repeat": 3,
+        "move": "a5g5",
+        "passed": true,
+        "elapsed_ms": 29.78,
+        "legal": true
+      }
+    ]
+  },
+  {
+    "version": "5.0.0",
+    "budget_seconds": 0.15,
+    "difficulty": "hard",
+    "trials": 30,
+    "passed": 30,
+    "legal": 30,
+    "median_ms": 114.28,
+    "results": [
+      {
+        "case": "queen mate in one",
+        "repeat": 1,
+        "move": "f7e8",
+        "passed": true,
+        "elapsed_ms": 0.92,
+        "legal": true,
+        "depth": 1,
+        "nodes": 17,
+        "qnodes": 17,
+        "tt_hits": 0,
+        "cutoffs": 5
+      },
+      {
+        "case": "queen mate in one",
+        "repeat": 2,
+        "move": "f7e8",
+        "passed": true,
+        "elapsed_ms": 0.8,
+        "legal": true,
+        "depth": 1,
+        "nodes": 17,
+        "qnodes": 17,
+        "tt_hits": 0,
+        "cutoffs": 5
+      },
+      {
+        "case": "queen mate in one",
+        "repeat": 3,
+        "move": "f7e8",
+        "passed": true,
+        "elapsed_ms": 1.0,
+        "legal": true,
+        "depth": 1,
+        "nodes": 17,
+        "qnodes": 17,
+        "tt_hits": 0,
+        "cutoffs": 5
+      },
+      {
+        "case": "back rank mate",
+        "repeat": 1,
+        "move": "a1a8",
+        "passed": true,
+        "elapsed_ms": 1.59,
+        "legal": true,
+        "depth": 1,
+        "nodes": 16,
+        "qnodes": 16,
+        "tt_hits": 0,
+        "cutoffs": 12
+      },
+      {
+        "case": "back rank mate",
+        "repeat": 2,
+        "move": "a1a8",
+        "passed": true,
+        "elapsed_ms": 1.53,
+        "legal": true,
+        "depth": 1,
+        "nodes": 16,
+        "qnodes": 16,
+        "tt_hits": 0,
+        "cutoffs": 12
+      },
+      {
+        "case": "back rank mate",
+        "repeat": 3,
+        "move": "a1a8",
+        "passed": true,
+        "elapsed_ms": 1.46,
+        "legal": true,
+        "depth": 1,
+        "nodes": 16,
+        "qnodes": 16,
+        "tt_hits": 0,
+        "cutoffs": 12
+      },
+      {
+        "case": "win hanging queen",
+        "repeat": 1,
+        "move": "e4d5",
+        "passed": true,
+        "elapsed_ms": 150.18,
+        "legal": true,
+        "depth": 3,
+        "nodes": 1001,
+        "qnodes": 744,
+        "tt_hits": 2,
+        "cutoffs": 699
+      },
+      {
+        "case": "win hanging queen",
+        "repeat": 2,
+        "move": "e4d5",
+        "passed": true,
+        "elapsed_ms": 150.39,
+        "legal": true,
+        "depth": 3,
+        "nodes": 1023,
+        "qnodes": 760,
+        "tt_hits": 2,
+        "cutoffs": 715
+      },
+      {
+        "case": "win hanging queen",
+        "repeat": 3,
+        "move": "e4d5",
+        "passed": true,
+        "elapsed_ms": 150.33,
+        "legal": true,
+        "depth": 3,
+        "nodes": 967,
+        "qnodes": 719,
+        "tt_hits": 2,
+        "cutoffs": 674
+      },
+      {
+        "case": "black wins hanging queen",
+        "repeat": 1,
+        "move": "e5d4",
+        "passed": true,
+        "elapsed_ms": 150.19,
+        "legal": true,
+        "depth": 3,
+        "nodes": 988,
+        "qnodes": 791,
+        "tt_hits": 1,
+        "cutoffs": 698
+      },
+      {
+        "case": "black wins hanging queen",
+        "repeat": 2,
+        "move": "e5d4",
+        "passed": true,
+        "elapsed_ms": 150.2,
+        "legal": true,
+        "depth": 3,
+        "nodes": 993,
+        "qnodes": 794,
+        "tt_hits": 2,
+        "cutoffs": 700
+      },
+      {
+        "case": "black wins hanging queen",
+        "repeat": 3,
+        "move": "e5d4",
+        "passed": true,
+        "elapsed_ms": 150.18,
+        "legal": true,
+        "depth": 3,
+        "nodes": 1059,
+        "qnodes": 846,
+        "tt_hits": 2,
+        "cutoffs": 749
+      },
+      {
+        "case": "avoid poisoned rook",
+        "repeat": 1,
+        "move": "e4a8",
+        "passed": true,
+        "elapsed_ms": 150.11,
+        "legal": true,
+        "depth": 3,
+        "nodes": 1310,
+        "qnodes": 1203,
+        "tt_hits": 0,
+        "cutoffs": 956
+      },
+      {
+        "case": "avoid poisoned rook",
+        "repeat": 2,
+        "move": "e4a8",
+        "passed": true,
+        "elapsed_ms": 150.15,
+        "legal": true,
+        "depth": 3,
+        "nodes": 1342,
+        "qnodes": 1221,
+        "tt_hits": 0,
+        "cutoffs": 972
+      },
+      {
+        "case": "avoid poisoned rook",
+        "repeat": 3,
+        "move": "e4a8",
+        "passed": true,
+        "elapsed_ms": 150.21,
+        "legal": true,
+        "depth": 3,
+        "nodes": 1335,
+        "qnodes": 1218,
+        "tt_hits": 0,
+        "cutoffs": 969
+      },
+      {
+        "case": "queen promotion",
+        "repeat": 1,
+        "move": "a7a8q",
+        "passed": true,
+        "elapsed_ms": 150.28,
+        "legal": true,
+        "depth": 4,
+        "nodes": 1857,
+        "qnodes": 1600,
+        "tt_hits": 0,
+        "cutoffs": 1340
+      },
+      {
+        "case": "queen promotion",
+        "repeat": 2,
+        "move": "a7a8q",
+        "passed": true,
+        "elapsed_ms": 150.22,
+        "legal": true,
+        "depth": 5,
+        "nodes": 1988,
+        "qnodes": 1689,
+        "tt_hits": 0,
+        "cutoffs": 1422
+      },
+      {
+        "case": "queen promotion",
+        "repeat": 3,
+        "move": "a7a8q",
+        "passed": true,
+        "elapsed_ms": 150.22,
+        "legal": true,
+        "depth": 4,
+        "nodes": 1845,
+        "qnodes": 1588,
+        "tt_hits": 0,
+        "cutoffs": 1330
+      },
+      {
+        "case": "mate in two A",
+        "repeat": 1,
+        "move": "c7g7",
+        "passed": true,
+        "elapsed_ms": 123.83,
+        "legal": true,
+        "depth": 3,
+        "nodes": 1426,
+        "qnodes": 1326,
+        "tt_hits": 0,
+        "cutoffs": 1077
+      },
+      {
+        "case": "mate in two A",
+        "repeat": 2,
+        "move": "c7g7",
+        "passed": true,
+        "elapsed_ms": 117.88,
+        "legal": true,
+        "depth": 3,
+        "nodes": 1426,
+        "qnodes": 1326,
+        "tt_hits": 0,
+        "cutoffs": 1077
+      },
+      {
+        "case": "mate in two A",
+        "repeat": 3,
+        "move": "c7g7",
+        "passed": true,
+        "elapsed_ms": 117.77,
+        "legal": true,
+        "depth": 3,
+        "nodes": 1426,
+        "qnodes": 1326,
+        "tt_hits": 0,
+        "cutoffs": 1077
+      },
+      {
+        "case": "mate in two B",
+        "repeat": 1,
+        "move": "a5b6",
+        "passed": true,
+        "elapsed_ms": 65.53,
+        "legal": true,
+        "depth": 3,
+        "nodes": 896,
+        "qnodes": 827,
+        "tt_hits": 0,
+        "cutoffs": 682
+      },
+      {
+        "case": "mate in two B",
+        "repeat": 2,
+        "move": "a5b6",
+        "passed": true,
+        "elapsed_ms": 65.88,
+        "legal": true,
+        "depth": 3,
+        "nodes": 896,
+        "qnodes": 827,
+        "tt_hits": 0,
+        "cutoffs": 682
+      },
+      {
+        "case": "mate in two B",
+        "repeat": 3,
+        "move": "a5b6",
+        "passed": true,
+        "elapsed_ms": 66.59,
+        "legal": true,
+        "depth": 3,
+        "nodes": 896,
+        "qnodes": 827,
+        "tt_hits": 0,
+        "cutoffs": 682
+      },
+      {
+        "case": "mate in two C",
+        "repeat": 1,
+        "move": "e3f2",
+        "passed": true,
+        "elapsed_ms": 95.03,
+        "legal": true,
+        "depth": 3,
+        "nodes": 1290,
+        "qnodes": 1191,
+        "tt_hits": 0,
+        "cutoffs": 988
+      },
+      {
+        "case": "mate in two C",
+        "repeat": 2,
+        "move": "e3f2",
+        "passed": true,
+        "elapsed_ms": 110.78,
+        "legal": true,
+        "depth": 3,
+        "nodes": 1290,
+        "qnodes": 1191,
+        "tt_hits": 0,
+        "cutoffs": 988
+      },
+      {
+        "case": "mate in two C",
+        "repeat": 3,
+        "move": "e3f2",
+        "passed": true,
+        "elapsed_ms": 95.82,
+        "legal": true,
+        "depth": 3,
+        "nodes": 1290,
+        "qnodes": 1191,
+        "tt_hits": 0,
+        "cutoffs": 988
+      },
+      {
+        "case": "mate in two D",
+        "repeat": 1,
+        "move": "a5g5",
+        "passed": true,
+        "elapsed_ms": 76.26,
+        "legal": true,
+        "depth": 3,
+        "nodes": 973,
+        "qnodes": 898,
+        "tt_hits": 0,
+        "cutoffs": 740
+      },
+      {
+        "case": "mate in two D",
+        "repeat": 2,
+        "move": "a5g5",
+        "passed": true,
+        "elapsed_ms": 72.9,
+        "legal": true,
+        "depth": 3,
+        "nodes": 973,
+        "qnodes": 898,
+        "tt_hits": 0,
+        "cutoffs": 740
+      },
+      {
+        "case": "mate in two D",
+        "repeat": 3,
+        "move": "a5g5",
+        "passed": true,
+        "elapsed_ms": 75.26,
+        "legal": true,
+        "depth": 3,
+        "nodes": 973,
+        "qnodes": 898,
+        "tt_hits": 0,
+        "cutoffs": 740
+      }
+    ]
+  }
+]

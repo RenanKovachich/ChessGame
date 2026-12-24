@@ -1,0 +1,74 @@
+{
+  "phase1": {
+    "phase": 1,
+    "python": "3.12.16",
+    "pygame": "2.6.1",
+    "perft_depth3_nodes": 8902,
+    "perft_seconds": [
+      0.3933605219999663,
+      0.3898003649992461,
+      0.414400824999575,
+      0.39295851000042603,
+      0.4025030679995325
+    ],
+    "perft_median_seconds": 0.3933605219999663,
+    "startup_image_loads": 32,
+    "additional_loads_after_move_and_restart": 32,
+    "unchanged_render_requests": 120,
+    "unchanged_display_flips": 120,
+    "unchanged_legal_move_calls": 120,
+    "frame_hashes": {
+      "initial": "a5d52926f11d796fd07ae9134e7d6124449c2ac50625284c7737e08d64fc0a60",
+      "selected_e2": "e26de414c143ffd93a51d67a90cb9db78c2d1f8c163d826f303022a8b1ac6522",
+      "after_e4": "4e1830f433205416dcb8cd51814b6308c0e26454f1d6eb8be4cbbaeca8bf7745"
+    }
+  },
+  "phase2": {
+    "phase": 2,
+    "python": "3.12.16",
+    "pygame": "2.6.1",
+    "perft_depth3_nodes": 8902,
+    "perft_seconds": [
+      0.1263392399996519,
+      0.10596705099942483,
+      0.0891741790001106,
+      0.09250326599976688,
+      0.09831578400007857
+    ],
+    "perft_median_seconds": 0.09831578400007857,
+    "startup_image_loads": 12,
+    "additional_loads_after_move_and_restart": 0,
+    "unchanged_render_requests": 120,
+    "unchanged_display_flips": 0,
+    "unchanged_legal_move_calls": 0,
+    "frame_hashes": {
+      "initial": "a5d52926f11d796fd07ae9134e7d6124449c2ac50625284c7737e08d64fc0a60",
+      "selected_e2": "e26de414c143ffd93a51d67a90cb9db78c2d1f8c163d826f303022a8b1ac6522",
+      "after_e4": "4e1830f433205416dcb8cd51814b6308c0e26454f1d6eb8be4cbbaeca8bf7745"
+    }
+  },
+  "phase3": {
+    "phase": 3,
+    "python": "3.12.16",
+    "pygame": "2.6.1",
+    "perft_depth3_nodes": 8902,
+    "perft_seconds": [
+      0.1078743379999878,
+      0.09199480900008439,
+      0.09099225099998876,
+      0.09200509300001158,
+      0.09425440000006802
+    ],
+    "perft_median_seconds": 0.09200509300001158,
+    "startup_image_loads": 12,
+    "additional_loads_after_move_and_restart": 0,
+    "unchanged_render_requests": 120,
+    "unchanged_display_flips": 0,
+    "unchanged_legal_move_calls": 0,
+    "frame_hashes": {
+      "initial": "a5d52926f11d796fd07ae9134e7d6124449c2ac50625284c7737e08d64fc0a60",
+      "selected_e2": "e26de414c143ffd93a51d67a90cb9db78c2d1f8c163d826f303022a8b1ac6522",
+      "after_e4": "4e1830f433205416dcb8cd51814b6308c0e26454f1d6eb8be4cbbaeca8bf7745"
+    }
+  }
+}
