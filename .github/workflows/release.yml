@@ -53,14 +53,14 @@ jobs:
         run: ./scripts/build_windows.ps1 -UseCurrentPython
       - name: Preserve frozen smoke report
         if: always()
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: windows-frozen-smoke
           path: dist/smoke-report.json
           if-no-files-found: warn
           retention-days: 14
       - name: Upload Windows distributable
-        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: ChessGame-Windows-x64
           path: |
